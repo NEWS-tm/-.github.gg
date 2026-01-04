@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Горбушка | Крафтовая пекарня</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=2072&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <nav class="flex justify-between items-center p-6 max-w-6xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter text-orange-800">ГОРБУШКА</div>
+        <div class="space-x-6 hidden md:block">
+            <a href="#about" class="hover:text-orange-600 transition">О нас</a>
+            <a href="#menu" class="hover:text-orange-600 transition">Хлеб</a>
+            <a href="#contact" class="hover:text-orange-600 transition">Контакты</a>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-[70vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl mb-4">Настоящий хлеб на закваске</h1>
+            <p class="text-lg md:text-xl font-light max-w-2xl mx-auto">Мы верим в три ингредиента: муку, воду и время. Выпекаем ежедневно с любовью и хрустящей корочкой.</p>
+            <button class="mt-8 bg-orange-700 hover:bg-orange-800 text-white px-8 py-3 rounded-full transition duration-300">Попробовать</button>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <img src="https://images.unsplash.com/photo-1585478259715-876a6a81fc08?q=80&w=1000&auto=format&fit=crop" alt="Процесс" class="rounded-lg shadow-xl">
+        </div>
+        <div>
+            <h2 class="text-4xl mb-6 text-orange-900">Искусство терпения</h2>
+            <p class="mb-4 text-stone-600 leading-relaxed">Наше тесто ферментируется более 24 часов. Это делает хлеб не только вкусным, но и полезным для пищеварения. Никаких промышленных дрожжей — только живая закваска.</p>
+            <ul class="space-y-2">
+                <li class="flex items-center">✅ Натуральные фермерские продукты</li>
+                <li class="flex items-center">✅ Ручной замес</li>
+                <li class="flex items-center">✅ Каменная печь</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-stone-200 py-20 px-6">
+        <div class="max-auto max-w-6xl">
+            <h2 class="text-4xl text-center mb-16 text-orange-900">Наш ассортимент</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=500&auto=format&fit=crop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Тартин классический</h3>
+                        <p class="text-stone-500 text-sm">Пшеничный хлеб с крупными дырками и тонкой хрустящей корочкой.</p>
+                        <p class="mt-4 font-bold text-orange-700">250 ₽</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=500&auto=format&fit=crop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Бородинский спешл</h3>
+                        <p class="text-stone-500 text-sm">Плотный ржаной хлеб с добавлением солода, патоки и кориандра.</p>
+                        <p class="mt-4 font-bold text-orange-700">180 ₽</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=500&auto=format&fit=crop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2">Чиабатта с оливками</h3>
+                        <p class="text-stone-500 text-sm">Итальянская классика с добавлением отборных каламата.</p>
+                        <p class="mt-4 font-bold text-orange-700">210 ₽</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-stone-900 text-stone-400 py-12 px-6 text-center">
+        <p class="text-white mb-4 italic">"Хлеб — всему голова"</p>
+        <p>Москва, ул. Мучная, д. 10</p>
+        <p>+7 (999) 000-00-00</p>
+        <div class="mt-8 text-xs border-t border-stone-800 pt-8">
+            &copy; 2024 Пекарня Горбушка. Создано в рамках ДЗ.
+        </div>
+    </footer>
+
+</body>
+</html>
